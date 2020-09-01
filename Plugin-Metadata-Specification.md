@@ -1,6 +1,7 @@
 ```json
 {
     "plugins": [{
+
         "id": "tester",
         "name": "Tester",
         "version": "1.0",
