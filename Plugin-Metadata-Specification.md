@@ -1,7 +1,7 @@
 ```json
 {
     "plugins": [{
-
+        "Loader": "java_plain",
         "id": "tester",
         "name": "Tester",
         "version": "1.0",
